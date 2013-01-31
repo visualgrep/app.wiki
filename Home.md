@@ -1,1 +1,1 @@
-[Editors integration](editors_integration)
+[Editors integration](editors_integration) How to open files in your preferred editor and move to the line (and column) containing the pattern found

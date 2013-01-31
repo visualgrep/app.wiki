@@ -19,6 +19,6 @@ Installation
 Supported Editors
 ==============
 
-[Sublime Text 2](http://www.sublimetext.com/)
+[Sublime Text 2](http://www.sublimetext.com/) The script assumes Sublime Text is installed under /Applications directory, if this isn't true on your environment you must edit the script
 
 [TextWrangler](http://www.barebones.com/products/textwrangler/) (Command line tools must be installed otherwise integration doesn't work)

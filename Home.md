@@ -1,1 +1,1 @@
-Welcome to the app wiki!
+[Editors integration](editors_integration)

@@ -5,7 +5,7 @@ About Integration
 
 User must download some scripts and install them on a specific directory.
 
-### Why are not scripts installed with VisualGrep distribution?
+### Why scripts are not installed with VisualGrep distribution?
 
 Apple sandbox rules require user _write_ these files himself, application can read but **can't write** on scripts directory
 

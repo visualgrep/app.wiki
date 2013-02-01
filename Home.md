@@ -1,1 +1,1 @@
-[Editors integration](Editors-Integration) How to open files in your preferred editor and move to the line (and column) containing the pattern found
+[Editors integration](https://github.com/visualgrep/app/wiki/Editors-Integration) How to open files in your preferred editor and move to the line (and column) containing the pattern found

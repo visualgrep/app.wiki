@@ -19,11 +19,9 @@ Installation
 Supported Editors
 ==============
 
-[Sublime Text 2](http://www.sublimetext.com/) The script assumes Sublime Text is installed under /Applications directory, if this isn't true on your environment you must edit the script
-
-[TextWrangler](http://www.barebones.com/products/textwrangler/) (Command line tools must be installed otherwise integration doesn't work)
-
-[Komodo Edit 6.x](http://www.activestate.com/komodo-edit)
+* [Sublime Text 2](http://www.sublimetext.com/) The script assumes Sublime Text is installed under /Applications directory, if this isn't true on your environment you must edit the script
+* [TextWrangler](http://www.barebones.com/products/textwrangler/) (Command line tools must be installed otherwise integration doesn't work)
+* [Komodo Edit 6.x](http://www.activestate.com/komodo-edit)
 
 Adding support to other editors
 ===============================
@@ -32,7 +30,7 @@ If your preferred editor isn't actually supported, you can create yourself a bas
 
 It's necessary the file name is equal to the application **bundle identifier** plus the extension ".sh".
 
-You can determine the **bundle identifier** executing the following command from Terminal.app; replace Finder with the name of your editor)
+You can determine the **bundle identifier** executing the following command from Terminal.app; replace Finder with the name of your editor
 
 `osascript -e 'id of app "Finder"'`
 

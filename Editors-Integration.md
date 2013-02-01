@@ -19,7 +19,9 @@ Installation
 Supported Editors
 ==============
 
-* [Sublime Text 2](http://www.sublimetext.com/) The script assumes Sublime Text is installed under /Applications directory, if this isn't true on your environment you must edit the script
+**The scripts assume applications are installed under /Applications directory, if this isn't true you must edit the scripts yourself**
+
+* [Sublime Text 2](http://www.sublimetext.com/) 
 * [TextWrangler](http://www.barebones.com/products/textwrangler/) (Command line tools must be installed otherwise integration doesn't work)
 * [Komodo Edit 6.x](http://www.activestate.com/komodo-edit)
 

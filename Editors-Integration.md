@@ -37,3 +37,8 @@ You can determine the **bundle identifier** executing the following command from
 `osascript -e 'id of app "Finder"'`
 
 We will be very happy if you decide to share your script with us
+
+Common pitfalls
+===============
+
+- Be sure scripts have `execute` bit set, make a `chmod +x *.sh` inside script directory

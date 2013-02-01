@@ -1,4 +1,4 @@
-VisualGrep allows to open found files in external editors but cursor doesn't move to line containing the pattern found, some editors can be integrated to eliminate this limitation.
+VisualGrep allows to open found files in external editors but cursor doesn't move to the line containing the pattern found, some editors can be integrated to eliminate this limitation.
 
 About Integration
 ====================

@@ -35,3 +35,5 @@ It's necessary the file name is equal to the application **bundle identifier** p
 You can determine the **bundle identifier** executing the following command from Terminal.app; replace Finder with the name of your editor)
 
 `osascript -e 'id of app "Finder"'`
+
+We will be very happy if you decide to share your script with us

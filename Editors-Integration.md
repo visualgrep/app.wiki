@@ -7,7 +7,7 @@ User must download some scripts and install them on a specific directory.
 
 ### Why scripts are not installed with VisualGrep distribution?
 
-Apple sandbox rules require user _write_ these files himself, application can read but **can't write** on scripts directory
+Apple sandbox rules require user _writes_ these files himself, application can read but **can't write** on scripts directory
 
 Installation
 ============

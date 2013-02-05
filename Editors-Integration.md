@@ -43,8 +43,8 @@ You can determine the **bundle identifier** executing the following command from
 The script receives one or more triples, every triple consist of (in the order shown below)
 
 1. The file full path
-2. The line containing the found pattern into fils
-3. The first column where pattern starts
+2. The line containing the found pattern into file
+3. The column where pattern appears the first time in the line
 
 We will be very happy if you decide to share your script with us
 

@@ -7,7 +7,7 @@ Setup
 -----
 
 
-The first task is to make a symlink to visgrep. Assuming you've placed `VisualGrep` in the `Applications` folder, and that you have a ~/bin directory in your path, you can run:
+The first task is to make a symlink to visgrep. Assuming you've placed `VisualGrep` in the `Applications` folder, and that you have a `~/bin` directory in your path, you can run:
 
 `ln -s "/Applications/VisualGrep.app/Contents/Resources/visgrep" ~/bin/visgrep`
 

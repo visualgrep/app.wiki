@@ -1,2 +1,2 @@
-[Editors integration](https://github.com/visualgrep/app/wiki/Editors-Integration) How to open files in your preferred editor and move to the line (and column) containing the pattern found
+[Editors integration](https://github.com/visualgrep/app/wiki/Editors-Integration) How to open files in your preferred editor and move to the line (and column) containing the pattern found  
 [Command line support](https://github.com/visualgrep/app/wiki/CommandLine-Support) Starting searches from command line

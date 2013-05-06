@@ -1,7 +1,7 @@
 Overview
 ========
 
-VisualGrep includes a command line tool, visgrep, to start searches from the command line. This can be used to launch the user interface and run searches.
+VisualGrep includes a command line tool, `visgrep`, to start searches from the command line. This can be used to launch the user interface and run searches.
 
 Setup
 -----

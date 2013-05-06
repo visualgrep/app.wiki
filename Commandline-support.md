@@ -16,25 +16,27 @@ Usage
 
 Run `visgrep --help`
 
-`visgrep: Launch the VisualGrep user interface`  
-`usage: visgrep [-hvw] [-t template_name] [path] pattern`  
-`At least specify the string pattern to search.`  
-`If search path isn't specified then use the current directory.`  
-`-t, --template=TEMPLATE_NAME  Start the search using the selected template`  
-`-w, --wait                    Wait until user closes the VisualGrep document`  
-`                              or the application before returning to shell`  
-`-h, --help                    Show this help`  
-`-v, --version                 Show version`  
-`Example`  
-`visgrep foo                   Search the pattern 'foo'`  
-`                              into current directory and any subfolders`  
-`visgrep /Users foo            Search the pattern 'foo'`  
-`                              into the directory '/Users' and any subfolders`  
-`visgrep -t html               Search using the template 'html'`  
-`                              the template must contain search path`  
-`                              and pattern otherwise the search doesn't start`  
-`visgrep -t html foo           Search using the template 'html'`  
-`                              and override (if any) the pattern with 'foo'`  
-`visgrep -t html /Users foo    Search using the template 'html'`  
-`                              and override (if any) the pattern with 'foo'`  
-`                              and the search path with '/Users'`
+<pre>
+visgrep: Launch the VisualGrep user interface
+usage: visgrep [-hvw] [-t template_name] [path] pattern
+At least specify the string pattern to search.
+If search path isn't specified then use the current directory.
+-t, --template=TEMPLATE_NAME  Start the search using the selected template
+-w, --wait                    Wait until user closes the VisualGrep document
+                              or the application before returning to shell
+-h, --help                    Show this help
+-v, --version                 Show version
+Example
+visgrep foo                   Search the pattern 'foo'
+                              into current directory and any subfolders
+visgrep /Users foo            Search the pattern 'foo'
+                              into the directory '/Users' and any subfolders
+visgrep -t html               Search using the template 'html'
+                              the template must contain search path
+                              and pattern otherwise the search doesn't start
+visgrep -t html foo           Search using the template 'html'
+                              and override (if any) the pattern with 'foo'
+visgrep -t html /Users foo    Search using the template 'html'
+                              and override (if any) the pattern with 'foo'
+                              and the search path with '/Users'
+</pre>

@@ -12,7 +12,7 @@ Apple sandbox rules require user _writes_ these files himself, application can r
 Installation
 ============
 
-1. Create (if not already exists) the directory `/Users/[Your user name]/Library/Application Scripts/com.visualgrep` (Replace `[Your user name]` with you real account name)
+1. Create (if not already exists) the directory `/Users/[Your user name]/Library/Application Scripts/com.visualgrep` (Replace `[Your user name]` with you real account name) **Since version 1.2.6 the path is `/Users/[Your user name]/Library/Application Scripts/com.visualgrep/editors`**
 2. Download the scripts zip file from [editor-integration project](https://github.com/visualgrep/editors-integration/archive/master.zip)
 3. Unzip the file onto the directory `/Users/[Your user name]/Library/Application Scripts/com.visualgrep`, be sure scripts files are inside directory not subdirectories
 

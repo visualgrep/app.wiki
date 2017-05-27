@@ -25,6 +25,11 @@ Supported Editors
 * [TextWrangler](http://www.barebones.com/products/textwrangler/) (Command line tools must be installed otherwise integration doesn't work)
 * [Komodo Edit 6.x](http://www.activestate.com/komodo-edit)
 
+Third party Scripts
+===================
+
+The community can share their scripts creating a pull request after forking the project [VisualGrep Editors Integration](https://github.com/visualgrep/editors-integration)
+
 Adding support to other editors
 ===============================
 
